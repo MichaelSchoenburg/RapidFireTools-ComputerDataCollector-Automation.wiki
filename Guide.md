@@ -1,6 +1,6 @@
 
 1. Move the Project to a usb stick.
-<img src="./Images/1.png"/>
+<img src="https://github.com/MichaelSchoenburg/RapidFireTools-ComputerDataCollector-Automation/blob/main/Images/1.png"/>
 
 2. Run the "Download.ps1" to download the Computer Data Collector from RapidFire Tools by right clicking and then choosing "Run with PowerShell".
 <img src="./Images/2.png"/>
